@@ -9,3 +9,7 @@
 # Addition Function
 
 x=1+2
+
+# Division Function
+
+y=5%2
